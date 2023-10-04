@@ -1,6 +1,6 @@
 ---
 
-### Release Notes (v0.1.0):
+### Release Notes (v0.1.0)
 
 - endpoints have been added and routed to require a plot key/number combination for access
     - initial state has been converted to new `Plot {key: 'none', num: 0}` instead of `''`
